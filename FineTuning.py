@@ -4,10 +4,6 @@ import torch.nn.functional as F
 from model.clip_model.model import Transformer
 
 
-###########################################
-# ########## 跨模态可靠性感知增强 ######### #
-###########################################
-
 class CrossModalReliabilityFusion(nn.Module):
     def __init__(self, dim=512, transformer_layers=2, heads=8):
         super().__init__()
