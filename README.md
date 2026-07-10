@@ -26,7 +26,7 @@ Pretrained CLIP model could be found in the 30 lines of [CLIP/clip/clip.py](http
 
 You should copy ViT-B-32.pt to this dir.
 
-### 3.2 Generate dataset
+### 3.2 Original dataset
 
 ### Processing dataset
 Before training, you need to download the oringal data from [coco](https://cocodataset.org/#download)(include 2017 train,val and annotations), [nuswide](https://lms.comp.nus.edu.sg/wp-content/uploads/2019/research/nuswide/NUS-WIDE.html)(include all), [mirflickr25k](https://www.kaggle.com/datasets/paulrohan2020/mirflickr25k)(include mirflickr25k and mirflickr25k_annotations_v080), 
@@ -52,6 +52,10 @@ dataset
     └── label.mat
 ~~~
 > (Source: [DCHMT](https://github.com/kalenforn/DCHMT))
+
+
+### 3.3 Generated dataset
+[网盘](https://pan.quark.cn/s/b4e674a2e931?pwd=ZA2w)
 
 
 ## 4. Train
