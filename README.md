@@ -55,7 +55,9 @@ dataset
 
 
 ### 3.3 Generated dataset
-[网盘](https://pan.quark.cn/s/b4e674a2e931?pwd=ZA2w)
+The generated dataset used in the paper is included in the Quark Cloud below.
+
+> [Generated dataset](https://pan.quark.cn/s/b4e674a2e931?pwd=ZA2w)
 
 
 ## 4. Train
